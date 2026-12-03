@@ -1,17 +1,12 @@
-# Vadim Proskurin
-
-**Software Engineer**
-
-I build production software across backend systems, distributed services, game development, and AI-powered automation. I enjoy working across the full development lifecycle, from system design and implementation to deployment, observability, and production support.
-
 ## Technologies
 
-**Languages:** C++, Go, PHP, C#  
-**Backend:** Distributed systems, microservices, system design, networking  
-**Data and messaging:** MySQL, Redis, Protobuf  
+**Languages:** C++, C#, Go, PHP, ~~Haxe~~  
+**Databases:** MySQL, Redis  
+**Messaging:** Protobuf, Avro, Amazon SQS  
 **Infrastructure:** Kubernetes, Docker, AWS, CI/CD, Argo CD, Linux  
-**Observability and quality:** Prometheus, Grafana 
-**AI:** LLM APIs, Embeddings, MCP servers, AI agents, automation
+**Observability:** Prometheus, Grafana, Google Breakpad, Sentry  
+**AI:** LLM APIs, Embeddings, MCP servers, AI agents  
+**Game development:** Cocos2d-x, Unity, ~~OpenFL/Starling~~
 
 ## Contact
 
